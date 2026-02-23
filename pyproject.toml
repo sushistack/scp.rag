@@ -1,0 +1,13 @@
+[project]
+name = "scp-rag"
+version = "0.1.0"
+description = "SCP Wiki Crawler + Storyboard Generator"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx",
+    "beautifulsoup4",
+    "google-genai",
+    "tqdm",
+    "tenacity",
+    "python-dotenv",
+]
