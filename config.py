@@ -9,9 +9,8 @@ load_dotenv()
 
 # ── Paths ──────────────────────────────────────────────────────────────────
 PROJECT_ROOT = Path(__file__).parent
-DATA_DIR = PROJECT_ROOT / "data"
+DATA_DIR = Path("/mnt/data")
 RAW_DIR = DATA_DIR / "raw"
-CHROMA_DIR = PROJECT_ROOT / "chroma_db"
 SCP_ID_LIST_PATH = DATA_DIR / "scp_id_list.json"
 FAILED_IDS_PATH = DATA_DIR / "failed_ids.json"
 
